@@ -1,0 +1,24 @@
+/* Manage Book Section */
+
+#books-section .card {
+    border-radius: 10px;
+}
+
+#books-section table th {
+    font-weight: 600;
+}
+
+#books-section button {
+    border-radius: 8px;
+}
+
+
+/* Modal Styles */
+
+.modal-header {
+    border-bottom: none;
+}
+
+.modal-footer {
+    border-top: none;
+}
